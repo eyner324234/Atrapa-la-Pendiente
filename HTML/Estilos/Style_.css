@@ -1,0 +1,134 @@
+*{
+    margin: 0px;
+    
+}
+
+body {
+    background-color: rgb(239, 230, 217);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+header { 
+    color: rgb(4, 4, 129);
+    text-align: center;
+    font-size: large;
+}   
+
+.sub {
+    color: rgb(203, 97, 97);
+
+}
+
+.sub_mayusculas{
+    color:rgb(1, 62, 15);
+    
+
+}
+
+.lista{
+    color:rgba(23, 23, 137, 0.852)
+}
+
+
+button {
+
+    color:rgb(2, 3, 0)
+}
+
+.sin_numero {
+    list-style:none;
+}
+
+.sin_puntos{
+    list-style: none;
+}
+
+.redireccion{
+    float: left;
+    margin: 10px;
+
+}
+
+.espacio{
+    clear: both;
+}
+
+nav{
+    background-color: lightblue;
+    height: 40px;
+    width: 480px;
+    text-align: center;
+    margin: 30px;
+}
+#margen_contenido{
+    height: 10px;
+    width: 200px;
+    margin: 30px;
+}
+
+.article{
+    height: 60px;
+    width: 1100px;
+}
+
+p{
+    width: 900px;
+}
+
+.sub3{
+    text-align: center;
+    font-size: large;
+    color: rgb(203, 97, 97);
+
+}
+
+.img{
+    text-align: center;
+
+}
+
+footer{
+    background-color: black;
+    text-align:center;
+    width: 1500px;
+    height: 20px;
+    color: white;
+    position: absolute;
+    bottom: -1px;
+}
+.margen{
+    width: 900px;
+    height: 250px;
+    margin: 30px;
+}
+
+.margen_img{
+    width: 400px;
+    height: 400px;
+    margin: 30px;
+}
+.video{
+    height:200px;
+    width: 50px;
+    margin: 30px;
+    text-align: right;
+    position: absolute;
+    bottom: -850px;
+
+}
+
+.abajo{
+    background-color: black;
+    text-align:center;
+    width: 1500px;
+    height: 20px;
+    color: white;
+    position: absolute;
+    bottom: -1070px;
+}
+
+.boton{
+    text-align: right;
+}
+
+
